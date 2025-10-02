@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">ViewsApp</string>
+    <string name="button_description">Кнопка действия</string>
+    <string name="rectangle_description">Прямоугольный элемент</string>
+    <string name="polygon_description">Многоугольный элемент</string>
 </resources>
